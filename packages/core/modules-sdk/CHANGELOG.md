@@ -1,5 +1,14 @@
 # @medusajs/modules-sdk
 
+## 2.25.1
+
+### Patch Changes
+
+- Updated dependencies []:
+  - @medusajs/query@2.25.1
+  - @medusajs/utils@2.25.1
+  - @medusajs/deps@2.25.1
+
 ## 2.25.0
 
 ### Patch Changes

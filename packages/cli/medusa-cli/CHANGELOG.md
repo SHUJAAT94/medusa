@@ -1,5 +1,16 @@
 # Change Log
 
+## 2.25.1
+
+### Patch Changes
+
+- [#18311](https://github.com/medusajs/medusa/pull/18311) [`f084845`](https://github.com/medusajs/medusa/commit/f0848450dbc424722fc5abc7386fb7056902c713) Thanks [@olivermrbl](https://github.com/olivermrbl)! - feat(bundler,medusa,cli): add medusa bundle:analyze to inspect a bundled build
+
+- Updated dependencies []:
+  - @medusajs/utils@2.25.1
+  - @medusajs/deps@2.25.1
+  - @medusajs/telemetry@2.25.1
+
 ## 2.25.0
 
 ### Patch Changes
